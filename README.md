@@ -1,9 +1,13 @@
 # Hi, I'm Noor Alhuda 👋
 
-GIS Analyst & Geological Engineer from Jordan 🇯🇴
-Currently based in the UAE 🇦🇪
+GIS Analyst & Geological Engineer from Jordan 🇯🇴  
+Based in the UAE 🇦🇪
 
-## Skills
+I focus on spatial analysis, WebGIS development, and remote sensing applications using modern GIS tools and Python.
+
+---
+
+## 🛠️ Skills
 
 - ArcGIS Pro
 - QGIS
@@ -14,24 +18,35 @@ Currently based in the UAE 🇦🇪
 - Streamlit
 - Git & GitHub
 
-## Currently Learning
+---
 
-- WebGIS
+## 📚 Currently Learning
+
+- WebGIS Development
 - GeoPandas
-- Leaflet
+- Leaflet.js
 - OpenLayers
 - FastAPI
 
-## Projects
+---
 
-🗺️ Spatial Analysis
+## 🚀 Portfolio
 
-🌍 WebGIS Applications
+- 🗺️ **Jebel Hafeet WebGIS**  
+  Interactive web map built using QGIS2Web and Leaflet  
+  👉 https://github.com/noor-aljariri/jebel-hafeet-webgis
 
-📊 Remote Sensing
+---
 
-## Connect with me
+## 📊 Focus Areas
+
+- Spatial Analysis & Mapping
+- WebGIS Applications
+- Remote Sensing & Image Analysis
+
+---
+
+## 📫 Connect with me
 
 - LinkedIn: https://www.linkedin.com/in/noor-alhuda-al-jariri/
 - Email: nooraljariri8@gmail.com
-
