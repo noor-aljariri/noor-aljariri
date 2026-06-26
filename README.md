@@ -32,8 +32,8 @@ I focus on spatial analysis, WebGIS development, and remote sensing applications
 
 ## 🚀 Portfolio
 
-- 🗺️ **Jebel Hafeet WebGIS**  
-  Interactive web map built using QGIS2Web and Leaflet  
+- 🗺️ **Jebel Hafeet Terrain & WebGIS Analysis**  
+  Terrain and geomorphological analysis of Jebel Hafeet using DEM data, combined with an interactive WebGIS application and cartographic map outputs.  
   👉 https://github.com/noor-aljariri/jebel-hafeet-webgis
 
 ---
