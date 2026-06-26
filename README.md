@@ -32,5 +32,6 @@ Currently based in the UAE 🇦🇪
 
 ## Connect with me
 
-LinkedIn: https://www.linkedin.com/in/noor-alhuda-al-jariri/
-Email: nooraljariri8@gmail.com
+-LinkedIn: https://www.linkedin.com/in/noor-alhuda-al-jariri/
+-Email: nooraljariri8@gmail.com
+
