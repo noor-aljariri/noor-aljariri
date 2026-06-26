@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Noor 👋
 
-<!--
-**noor-aljariri/noor-aljariri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+GIS Analyst & Geological Engineer from Jordan 🇯🇴
+Currently based in the UAE 🇦🇪
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- ArcGIS Pro
+- QGIS
+- Spatial Analysis
+- Remote Sensing
+- Python
+- SQL
+- Streamlit
+- Git & GitHub
+
+## Currently Learning
+
+- WebGIS
+- GeoPandas
+- Leaflet
+- OpenLayers
+- FastAPI
+
+## Projects
+
+🗺️ Spatial Analysis
+
+🌍 WebGIS Applications
+
+📊 Remote Sensing
+
+## Connect with me
+
+LinkedIn: https://www.linkedin.com/in/noor-alhuda-al-jariri/
+Email: nooraljariri8@gmail.com
