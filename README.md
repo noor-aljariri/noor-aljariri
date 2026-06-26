@@ -1,3 +1,5 @@
+![Banner](banner.png)
+
 # Hi, I'm Noor Alhuda 👋
 
 GIS Analyst & Geological Engineer from Jordan 🇯🇴  
