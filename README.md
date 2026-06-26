@@ -1,4 +1,4 @@
-# Hi, I'm Noor 👋
+# Hi, I'm Noor Alhuda 👋
 
 GIS Analyst & Geological Engineer from Jordan 🇯🇴
 Currently based in the UAE 🇦🇪
