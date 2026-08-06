@@ -39,6 +39,9 @@ I focus on spatial analysis, WebGIS development, and remote sensing applications
 - 🗺️ **Jebel Hafeet Terrain & WebGIS Analysis**  
   Terrain and geomorphological analysis of Jebel Hafeet using DEM data, combined with an interactive WebGIS application and cartographic map outputs.  
   👉 https://github.com/noor-aljariri/jebel-hafeet-webgis
+- 🗺️ **BGS Borehole 3D Geological Model**
+  Interactive 3D geological visualization and cross-sections created from British Geological Survey (BGS) borehole data using QGIS, QGIS Geoscience Plugin, and QGIS2threejs. The project integrates geotechnical borehole information with GIS to visualize subsurface conditions in 2D and 3D environments.
+  👉 https://github.com/noor-aljariri/bgs-borehole-3d-model
 
 ---
 
